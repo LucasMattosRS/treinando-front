@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: monospace;
+    background: url("https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1950&q=80");
+    background-size: cover;
+    color: #00fff7;
+}
+
+/* GLITCH TITLE */
+h1 {
+    text-align: center;
+    text-shadow: 0 0 10px #00fff7, 0 0 20px #00aaff;
+    animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(2px, -2px); }
+    60% { transform: translate(-1px, 1px); }
+    80% { transform: translate(1px, -1px); }
+}
+
+/* GLASS PANEL */
+.panel, .login-box, fieldset {
+    background: rgba(0,0,0,0.6);
+    border: 1px solid #00fff7;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px #00fff7;
+}
+
+/* INPUTS */
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    background: black;
+    border: 1px solid #00fff7;
+    color: #00fff7;
+}
+
+button:hover {
+    background: #00fff7;
+    color: black;
+    cursor: pointer;
+}
+
+/* CARDS DASHBOARD */
+.card {
+    border: 1px solid #00fff7;
+    padding: 10px;
+    margin: 10px;
+}

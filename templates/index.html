@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa Flocuturama</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Pesquisa Flocuturama</h1>
+
+    <fieldset>
+        <legend>Formulário de Pesquisa</legend>
+
+        <form action="/search" method="get">
+
+            <label for="query">Digite seu nome:</label>
+            <input type="text" id="query" name="query" required>
+
+            <label for="age">Digite sua idade:</label>
+            <input type="number" id="age" name="age" required>
+
+            <label for="birthdate">Digite sua data de nascimento:</label>
+            <input type="date" id="birthdate" name="birthdate" required>
+
+            <label for="email">Digite seu email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Digite seu telefone:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <small>Exemplo: (99) 99999-9999</small>
+
+            <label for="photo">Upload de foto:</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required>
+
+            <label>Qual é o seu gênero?</label>
+            <select id="gender" name="gender" required>
+                <option value="">Selecione</option>
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+                <option value="outro">Prefiro não informar</option>
+            </select>
+
+            <label>Estado civil:</label>
+            <select id="marital_status" name="marital_status" required>
+                <option value="">Selecione</option>
+                <option value="solteiro">Solteiro</option>
+                <option value="casado">Casado</option>
+                <option value="divorciado">Divorciado</option>
+                <option value="viuvo">Viúvo</option>
+            </select>
+
+            <label>Qual seu estado atual?</label>
+            <select id="current_state" name="current_state" required>
+                <option value="">Selecione</option>
+                <option value="sp">São Paulo</option>
+                <option value="rj">Rio de Janeiro</option>
+                <option value="mg">Minas Gerais</option>
+                <option value="es">Espírito Santo</option>
+            </select>
+
+            <label>Digite seu município:</label>
+            <input type="text" id="municipality" name="municipality" required>
+
+            <label>Digite sua profissão:</label>
+            <input type="text" id="profession" name="profession" required>
+
+            <label>Estilo musical favorito:</label>
+            <select id="favorite_music" name="favorite_music" required>
+                <option value="">Selecione</option>
+                <option value="rock">Rock</option>
+                <option value="pop">Pop</option>
+                <option value="hiphop">Hip-Hop</option>
+                <option value="sertanejo">Sertanejo</option>
+                <option value="forro">Forró</option>
+            </select>
+
+            <label>Qual seu filme favorito?</label>
+            <input type="text" id="favorite_movie" name="favorite_movie" required>
+
+            <label>Qual seu livro favorito?</label>
+            <input type="text" id="favorite_book" name="favorite_book" required>
+
+            <label>Qual seu esporte favorito?</label>
+            <select id="favorite_sport" name="favorite_sport" required>
+                <option value="">Selecione</option>
+                <option value="futebol">Futebol</option>
+                <option value="basquete">Basquete</option>
+                <option value="volei">Vôlei</option>
+                <option value="tenis">Tênis</option>
+                <option value="natacao">Natação</option>
+            </select>
+
+            <label>Qual seu hobby favorito?</label>
+            <input type="text" id="favorite_hobby" name="favorite_hobby" required>
+
+            <label>Qual seu tipo de comida favorita?</label>
+            <select id="favorite_food" name="favorite_food" required>
+                <option value="">Selecione</option>
+                <option value="italiana">Italiana</option>
+                <option value="japonesa">Japonesa</option>
+                <option value="mexicana">Mexicana</option>
+                <option value="brasileira">Brasileira</option>
+                <option value="chinesa">Chinesa</option>
+            </select>
+
+            <label>Qual seu tipo de bebida favorita?</label>
+            <select id="favorite_drink" name="favorite_drink" required>
+                <option value="">Selecione</option>
+                <option value="agua">Água</option>
+                <option value="refrigerante">Refrigerante</option>
+                <option value="suco">Suco</option>
+                <option value="cafe">Café</option>
+                <option value="cha">Chá</option>
+            </select>
+
+            <!-- 🧠 OPINIÃO -->
+            <label for="opinion">Deixe sua opinião:</label>
+            <textarea id="opinion" name="opinion" rows="4" placeholder="Escreva o que achou da pesquisa..."></textarea>
+
+            <button type="submit">Pesquisar</button>
+
+        </form>
+
+        <!-- 🌐 REDES SOCIAIS -->
+        <div class="socials">
+            <h3>Minhas redes sociais</h3>
+
+            <a href="#" target="_blank">📘 Facebook</a>
+            <a href="#" target="_blank">📸 Instagram</a>
+            <a href="#" target="_blank">🐦 X (Twitter)</a>
+            <a href="#" target="_blank">💼 LinkedIn</a>
+        </div>
+
+    </fieldset>
+
+</body>
+</html>

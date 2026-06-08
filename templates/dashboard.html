@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>CYBER DASHBOARD</h1>
+
+<div class="panel">
+    {% for r in data %}
+        <div class="card">
+            <p>Nome: {{ r[1] }}</p>
+            <p>Idade: {{ r[2] }}</p>
+            <p>Email: {{ r[3] }}</p>
+            <p>Opinião: {{ r[4] }}</p>
+        </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
